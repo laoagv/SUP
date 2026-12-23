@@ -1,0 +1,30 @@
+.container{
+    font-size: clamp(0.5rem, 2.7vw, 2rem);
+    margin: 1rem 0;
+
+    
+}
+.tableHead{
+
+}
+.tableBody{
+
+}
+.tableH{
+
+}
+.tableR{
+
+}
+.tableD{
+}
+
+.tableH,
+.tableD {
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Толщина + стиль + цвет в одном свойстве */
+    padding: 3vw, 2vw;
+}
+.tableDiv{
+    display: flex;
+    justify-content: center;
+}

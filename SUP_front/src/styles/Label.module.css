@@ -1,0 +1,4 @@
+.title{
+    margin: clamp(0.2rem, 1vw, 0.5rem);
+    font-size: clamp(1rem, 3vw + 0.5rem, 2rem);
+}

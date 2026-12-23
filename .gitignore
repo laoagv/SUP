@@ -1,0 +1,23 @@
+# Env и секреты
+.env
+.env.*
+!.env.example
+
+# Python / Django
+Sup_venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+SUP_back/db.sqlite3
+SUP_back/staticfiles/
+SUP_back/media/
+
+# Node / Vite
+SUP_front/node_modules/
+SUP_front/dist/
+
+# Прочее
+.DS_Store
+*.log
+

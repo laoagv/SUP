@@ -1,0 +1,37 @@
+[hidden] {
+  display: none !important;
+}
+.container{
+    position: relative;
+}
+.inpt{
+    min-width: 0px;
+    flex:1;
+    width: 0;
+}
+.topRow button{
+    font-size: inherit;
+}
+.btn{
+    font-size: clamp(2rem, 2vw, 3rem);
+    padding: 0;
+}
+.kbrd{
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 100;
+   
+}
+.numbers button {
+  font-size: inherit;
+}
+.numbers{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    font-size: clamp(2rem, 2vw, 3rem);
+}
+.topRow{
+    display: flex;
+    font-size: clamp(2rem, 2vw, 3rem);
+}

@@ -1,0 +1,49 @@
+.container{
+    margin: clamp(0.2rem, 0.3vw, 2rem);
+    padding: 0;
+}
+.inpt{
+    border-radius: 0.5rem;
+    height: clamp(0.5rem, 3vw + 1rem, 2.5rem);
+    font-size: clamp(0.1rem, 0.65vw + 1rem, 3rem);
+    width: clamp(1rem, 5vw + 1rem, 4rem);
+    margin: 0 1vw;
+}
+.btn{
+    height: clamp(0.5rem, 3vw + 1rem, 2.5rem);
+    font-size: clamp(0.1rem, 0.5vw + 1rem, 2rem);
+    border-radius: 0.5rem;
+    margin: 0 1vw;
+}
+.createbox{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;         /* Ширина на 100% экрана */
+    height: 100vh;        /* Высота на 100% экрана */
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    justify-content: center; /* По горизонтали */
+    align-items: center;
+}
+.createform{
+    display: flex;
+    flex-direction: column;
+    max-width: 20rem;
+    background: rgba(0, 0, 0, 3);
+    z-index: 1003;
+    border-radius: 1rem;
+    border-color: #fff;
+    border-width: 0.1rem;
+    padding: 1rem;
+    border-style: solid;
+}
+.inptContainer{
+    display: flex;
+    margin-bottom: 0.5rem;
+}
+.inptContainer label{
+    text-align: left;
+    flex-grow: 1;
+}
